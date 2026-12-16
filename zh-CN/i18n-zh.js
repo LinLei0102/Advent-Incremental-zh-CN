@@ -10,7 +10,7 @@
         var tk = k.trim(), tv = RAW[k].trim();
         if (!has(TRIM, tk) || !TRIM[tk]) TRIM[tk] = tv;
     });
-    Object.assign(RAW, { "pulp": "纸浆" });
+    Object.assign(RAW, {"pulp":"纸浆","Smelting this all by hand is rather painful, and a lot of the metal is left in the slag. A small crucible should help a lot!":"全靠手工冶炼实在太累，而且大量金属都留在了矿渣里。一座小坩埚应该能帮上大忙！","Smelting this all by hand is rather painful, and a lot of the metal is left in the slag. A small crucible should help a lot!<br/><br/>Increase the metal extracted per ore by 5x":"全靠手工冶炼实在太累，而且大量金属都留在了矿渣里。一座小坩埚应该能帮上大忙！<br/><br/>每份矿石提炼出的金属提高至 5 倍","Make a simple pickaxe to help mine faster.<br/><br/>Halve the time to mine more ore":"制作一把简易镐，帮助你更快采矿。<br/><br/>采矿时间减半，从而开采更多矿石","This is too slow. What if you swung two pickaxes at once?<br/><br/>Halve the time to mine ore, again":"这样太慢了。要是同时挥舞两把镐会怎样？<br/><br/>再次将开采矿石的时间减半"});
     var LANG_KEY = "advent-incremental-language";
     var ORIGINAL_TITLE = "Advent Incremental";
     var ORIGINAL_DESCRIPTION = "An incremental game you play a day at a time, leading up to Christmas!";

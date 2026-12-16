@@ -15,7 +15,7 @@
 | `archive/original-text/` | 从源站抓取的 72 个原始 UTF-8 文件（HTML、CSS、JS、SVG、JSON、TXT），逐字节校验 SHA-256。 |
 | `archive/binary-base64/` | 从源站抓取的 38 个二进制文件的 Base64 文本副本（PNG、字体、ICO），清单中记录原始字节数与 SHA-256。 |
 | `archive/inventory.json` | 110 个有效资源的源 URL、类型、大小、哈希与归档路径。 |
-| `translation-map.json` | 英汉对照词库（1650 条原始词条，规范化后按原文->简体中文）。 |
+| `translation-map.json` | 英汉对照词库（1654 条原始词条，规范化后按原文->简体中文）。 |
 | `translation-audit.json` | 抓取数量、词库规模等本地化审计摘要。 |
 | `tools/restore_binary.py` | 可选工具：将归档还原为与源站完全一致的原始英文静态站点并校验哈希。 |
 

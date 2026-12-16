@@ -3,9 +3,9 @@
   "resourceFiles": 110,
   "textFilesArchived": 72,
   "binaryFilesArchived": 38,
-  "dictionaryRawEntries": 1650,
-  "dictionaryNormalizedEntries": 1636,
-  "runtimeCharacters": 102074,
+  "dictionaryRawEntries": 1654,
+  "dictionaryNormalizedEntries": 1640,
+  "runtimeCharacters": 102763,
   "localizationRuntimeVersion": "1.2.0",
   "enhancementScriptCharacters": 18941,
   "localizedStoryParagraphs": 60,
@@ -23,5 +23,6 @@
     "/N days decorated",
     "/click"
   ],
-  "resourceNameAudit": "全部 34 个运行时资源显示名均已覆盖，包含 pulp=纸浆"
+  "resourceNameAudit": "全部 34 个运行时资源显示名均已覆盖，包含 pulp=纸浆",
+  "inlineHtmlDescriptionEntries": 4
 }
