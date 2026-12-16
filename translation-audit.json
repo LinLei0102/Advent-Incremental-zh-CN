@@ -5,7 +5,7 @@
   "binaryFilesArchived": 38,
   "dictionaryRawEntries": 1654,
   "dictionaryNormalizedEntries": 1640,
-  "runtimeCharacters": 102763,
+  "runtimeCharacters": 102806,
   "localizationRuntimeVersion": "1.2.0",
   "enhancementScriptCharacters": 18941,
   "localizedStoryParagraphs": 60,
@@ -24,5 +24,13 @@
     "/click"
   ],
   "resourceNameAudit": "全部 34 个运行时资源显示名均已覆盖，包含 pulp=纸浆",
-  "inlineHtmlDescriptionEntries": 4
+  "inlineHtmlDescriptionEntries": 4,
+  "bottleneckLabelsCovered": [
+    "cutting speed",
+    "planting speed",
+    "forest cap",
+    "smelting speed",
+    "ore gain",
+    "coal gain"
+  ]
 }
