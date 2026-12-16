@@ -1,0 +1,1108 @@
+{
+  "source": "https://paperpilot.dev/advent/",
+  "extractedAt": "2026-12-16T21:17:47.459Z",
+  "entrypoint": "index.html",
+  "textFileCount": 72,
+  "resources": [
+    {
+      "path": "apple-touch-icon.png",
+      "url": "https://paperpilot.dev/advent/apple-touch-icon.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 9679,
+      "sha256": "6089d3a86ec79cfc3489848374fd9a3982eb9c77c603272c3de035f2137b1b5c",
+      "archive": "archive/binary-base64/apple-touch-icon.png.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/@fontsource.c175eac8.css",
+      "url": "https://paperpilot.dev/advent/assets/@fontsource.c175eac8.css",
+      "status": 200,
+      "contentType": "text/css; charset=utf-8",
+      "bytes": 8784,
+      "sha256": "fe0a5d8b9cc03f64565e7f582ff782a260aeb978bb4c6c5d840f94c51adb19e0",
+      "archive": "archive/original-text/assets/@fontsource.c175eac8.css",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/@pixi.051d1bd4.js",
+      "url": "https://paperpilot.dev/advent/assets/@pixi.051d1bd4.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 416993,
+      "sha256": "00b0c3a85fc62a75f2f019b5672ccf9e6b72d921293aae3671c5403c54436e06",
+      "archive": "archive/original-text/assets/@pixi.051d1bd4.js",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/@vue.359f7754.js",
+      "url": "https://paperpilot.dev/advent/assets/@vue.359f7754.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 136326,
+      "sha256": "db2b54c3455c356be18d0534b1689edfd4f9394aba5995f15594fd714f072a24",
+      "archive": "archive/original-text/assets/@vue.359f7754.js",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/adventCalendarGameJamCalandar.0fdeb6b8.png",
+      "url": "https://paperpilot.dev/advent/assets/adventCalendarGameJamCalandar.0fdeb6b8.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 387979,
+      "sha256": "0fdeb6b83a1b676ea6a8a893b674c5309cf72a34a5eb2e4df6509e4bebb223d5",
+      "archive": "archive/binary-base64/assets/adventCalendarGameJamCalandar.0fdeb6b8.png.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/amator.8216e0d2.js",
+      "url": "https://paperpilot.dev/advent/assets/amator.8216e0d2.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 2293,
+      "sha256": "8421beade11b4cc6323c62198191c322b87d1a789d9712c8fe08c9ef795c83cd",
+      "archive": "archive/original-text/assets/amator.8216e0d2.js",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/bear.edf00c04.svg",
+      "url": "https://paperpilot.dev/advent/assets/bear.edf00c04.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 13847,
+      "sha256": "edf00c0465afe9fb55ddd2f9a140c5a24ef3ebe7af84f80c26e598400a65ae27",
+      "archive": "archive/original-text/assets/bear.edf00c04.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/bearmaker.ad80a177.svg",
+      "url": "https://paperpilot.dev/advent/assets/bearmaker.ad80a177.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 14279,
+      "sha256": "ad80a17711a49d8f93d624ac01dc78f4010120a987a0d784008bfc4b0a7ac697",
+      "archive": "archive/original-text/assets/bearmaker.ad80a177.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/bezier-easing.a990b400.js",
+      "url": "https://paperpilot.dev/advent/assets/bezier-easing.a990b400.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 953,
+      "sha256": "4b1c06f840fa33001b9ea0f3361170f607af2a83379f22486845508e0948df2f",
+      "archive": "archive/original-text/assets/bezier-easing.a990b400.js",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/block.8b452cde.svg",
+      "url": "https://paperpilot.dev/advent/assets/block.8b452cde.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 4259,
+      "sha256": "8b452cde72fe1d0415338350ef8b700736759b292b1823de4e769a2d72c9871f",
+      "archive": "archive/original-text/assets/block.8b452cde.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/blockmaker.e21c206d.svg",
+      "url": "https://paperpilot.dev/advent/assets/blockmaker.e21c206d.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 5761,
+      "sha256": "e21c206dd62bbda33c3444888ccea56553eb2c7d1eb0b91d1c7ebfc883fa5944",
+      "archive": "archive/original-text/assets/blockmaker.e21c206d.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/boxmaker.72c76d1f.svg",
+      "url": "https://paperpilot.dev/advent/assets/boxmaker.72c76d1f.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 7044,
+      "sha256": "72c76d1feea67ee46c721ffb8ccb0572426a877379da504de3a9c87e491a8cc9",
+      "archive": "archive/original-text/assets/boxmaker.72c76d1f.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/bucket.a4045a93.svg",
+      "url": "https://paperpilot.dev/advent/assets/bucket.a4045a93.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 7098,
+      "sha256": "a4045a937e58a54b59e02ed2b3d908aa422ef4f429259dfa17bac0fdb4cfcb6d",
+      "archive": "archive/original-text/assets/bucket.a4045a93.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/bucketmaker.3b75b1e7.svg",
+      "url": "https://paperpilot.dev/advent/assets/bucketmaker.3b75b1e7.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 7468,
+      "sha256": "3b75b1e7c9f45a2ee4522922e36c9ad5ca784bedf21e19113bd3b1cb5fabe6a8",
+      "archive": "archive/original-text/assets/bucketmaker.3b75b1e7.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/bucketshovel.229ffa15.svg",
+      "url": "https://paperpilot.dev/advent/assets/bucketshovel.229ffa15.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 8175,
+      "sha256": "229ffa15fb6b400107ccedb8a3dd2f4148f64889b249a7e5b5705447f18aa60a",
+      "archive": "archive/original-text/assets/bucketshovel.229ffa15.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/bucketshovelmaker.464876b3.svg",
+      "url": "https://paperpilot.dev/advent/assets/bucketshovelmaker.464876b3.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 8991,
+      "sha256": "464876b32628554da0a11625e73ee9c72e6fdb09c00bb46c2dceb6d271c32e70",
+      "archive": "archive/original-text/assets/bucketshovelmaker.464876b3.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/button.35a47ce0.svg",
+      "url": "https://paperpilot.dev/advent/assets/button.35a47ce0.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 2630,
+      "sha256": "35a47ce0ee8902321f71cea268b38d9651cf9fc8d8ce948b4ee12d8118002deb",
+      "archive": "archive/original-text/assets/button.35a47ce0.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/buttonmaker.f149d63e.svg",
+      "url": "https://paperpilot.dev/advent/assets/buttonmaker.f149d63e.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 2988,
+      "sha256": "f149d63e829971e021e4cb5b90a9ca3fe64b359d635fd51b772d33d78507bbaf",
+      "archive": "archive/original-text/assets/buttonmaker.f149d63e.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/circuit.0fb4e2a7.svg",
+      "url": "https://paperpilot.dev/advent/assets/circuit.0fb4e2a7.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 13236,
+      "sha256": "0fb4e2a743de353763fa8bda6b06cd82f5cdc88c866245b5b2842528bad48298",
+      "archive": "archive/original-text/assets/circuit.0fb4e2a7.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/circuitmaker.f7f9f7ce.svg",
+      "url": "https://paperpilot.dev/advent/assets/circuitmaker.f7f9f7ce.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 13602,
+      "sha256": "f7f9f7cea445d025400ff9ef283d920229cb2c72746555c2793f62e86e53b223",
+      "archive": "archive/original-text/assets/circuitmaker.f7f9f7ce.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/cloth.7bcd7f37.png",
+      "url": "https://paperpilot.dev/advent/assets/cloth.7bcd7f37.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 5706,
+      "sha256": "7bcd7f37bb85470be08cbdc2810a409dd8634d7ee20fd4d371b5bda5fff4db7c",
+      "archive": "archive/binary-base64/assets/cloth.7bcd7f37.png.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/clothes.da589bf9.svg",
+      "url": "https://paperpilot.dev/advent/assets/clothes.da589bf9.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 2057,
+      "sha256": "da589bf92df6477187f71141c70143828f60fef2164d3ab51ebe15604d45485f",
+      "archive": "archive/original-text/assets/clothes.da589bf9.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/clothesmaker.7e083181.svg",
+      "url": "https://paperpilot.dev/advent/assets/clothesmaker.7e083181.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 2431,
+      "sha256": "7e0831812328a1ace633e98d52dd0321fc8c8ddd580ccd8e4bf2c58c68878b42",
+      "archive": "archive/original-text/assets/clothesmaker.7e083181.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/console.77f46a13.svg",
+      "url": "https://paperpilot.dev/advent/assets/console.77f46a13.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 5035,
+      "sha256": "77f46a139b56db796c9ed4a79fc597717a28efeb6c612ee1c92abb6ff7e31a46",
+      "archive": "archive/original-text/assets/console.77f46a13.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/consolemaker.f34ffdec.svg",
+      "url": "https://paperpilot.dev/advent/assets/consolemaker.f34ffdec.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 5396,
+      "sha256": "f34ffdece82e282d7c99453c2055bd8087c4e5398f79f604358ce41d0110d45a",
+      "archive": "archive/original-text/assets/consolemaker.f34ffdec.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/cursor.29168bf7.svg",
+      "url": "https://paperpilot.dev/advent/assets/cursor.29168bf7.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 291,
+      "sha256": "29168bf7ab8a967a0089da9ce1868e5499583cfe07d6f7a8d4ad50483842cadc",
+      "archive": "archive/original-text/assets/cursor.29168bf7.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/delete.942ea48a.svg",
+      "url": "https://paperpilot.dev/advent/assets/delete.942ea48a.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 706,
+      "sha256": "942ea48a3c55584edf07315a3ee232f16cca1c95b4860d4faabc44eaf9c57385",
+      "archive": "archive/original-text/assets/delete.942ea48a.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/earcut.03899505.js",
+      "url": "https://paperpilot.dev/advent/assets/earcut.03899505.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 6582,
+      "sha256": "8a9bd5179a4d48afca29bee2c54810916c8e971e070ab7b1fb1e01d6396095fa",
+      "archive": "archive/original-text/assets/earcut.03899505.js",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/elf.9fbfa563.png",
+      "url": "https://paperpilot.dev/advent/assets/elf.9fbfa563.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 6595,
+      "sha256": "9fbfa563cd686a4b9fc1da45446c5d95ec801bc1c640838add3f03614cffa4fc",
+      "archive": "archive/binary-base64/assets/elf.9fbfa563.png.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/elfManagement.436c8744.png",
+      "url": "https://paperpilot.dev/advent/assets/elfManagement.436c8744.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 6287,
+      "sha256": "436c87441a5a84e9a3ce113c95ef46906e274e371d0f2cf3bb7d41bcf42277dd",
+      "archive": "archive/binary-base64/assets/elfManagement.436c8744.png.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/eventemitter3.dc5195d7.js",
+      "url": "https://paperpilot.dev/advent/assets/eventemitter3.dc5195d7.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 2794,
+      "sha256": "77bc27ecdef9efa40a6e3956944ad8746c20c7164be1984152a64facee471651",
+      "archive": "archive/original-text/assets/eventemitter3.dc5195d7.js",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/gameLoop.ca22df8f.js",
+      "url": "https://paperpilot.dev/advent/assets/gameLoop.ca22df8f.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 2852,
+      "sha256": "68e20eb64413d71ebaf60488fc2522099b83523126e1026683a8e792c45696d2",
+      "archive": "archive/original-text/assets/gameLoop.ca22df8f.js",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/gears.1fab8ab6.png",
+      "url": "https://paperpilot.dev/advent/assets/gears.1fab8ab6.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 39868,
+      "sha256": "1fab8ab660526e2c22e3d53a9d6f042bd6408b33e204e9b5129d0019c315edf4",
+      "archive": "archive/binary-base64/assets/gears.1fab8ab6.png.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/gps.1c9577ce.png",
+      "url": "https://paperpilot.dev/advent/assets/gps.1c9577ce.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 114379,
+      "sha256": "1c9577ce5f69426b68fed881681b632d720a3321da99ea7a7e0351ca8e99b811",
+      "archive": "archive/binary-base64/assets/gps.1c9577ce.png.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/great-vibes-all-400-normal.f434a07e.woff",
+      "url": "https://paperpilot.dev/advent/assets/great-vibes-all-400-normal.f434a07e.woff",
+      "status": 200,
+      "contentType": "font/woff",
+      "bytes": 67156,
+      "sha256": "f434a07eec22e3fe118c6918a9d96f5ff606a1e5dbcfc784ba1efca98c5b04c5",
+      "archive": "archive/binary-base64/assets/great-vibes-all-400-normal.f434a07e.woff.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/great-vibes-latin-400-normal.553fd833.woff2",
+      "url": "https://paperpilot.dev/advent/assets/great-vibes-latin-400-normal.553fd833.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 33404,
+      "sha256": "553fd833571d149d17f3dfd32a4d92422431dc852be5b1af1576b2298c65c4d3",
+      "archive": "archive/binary-base64/assets/great-vibes-latin-400-normal.553fd833.woff2.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/great-vibes-latin-ext-400-normal.22f2aa42.woff2",
+      "url": "https://paperpilot.dev/advent/assets/great-vibes-latin-ext-400-normal.22f2aa42.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 23340,
+      "sha256": "22f2aa42818aee9ff7e3c71ea8845a89b332bd923f8ce4796f4a64ddee804c47",
+      "archive": "archive/binary-base64/assets/great-vibes-latin-ext-400-normal.22f2aa42.woff2.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/great-vibes-vietnamese-400-normal.7c6d919c.woff2",
+      "url": "https://paperpilot.dev/advent/assets/great-vibes-vietnamese-400-normal.7c6d919c.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 9152,
+      "sha256": "7c6d919cf6e4af1d89379af9df724d6115ee02459d2dad56d1e5f188080d2abb",
+      "archive": "archive/binary-base64/assets/great-vibes-vietnamese-400-normal.7c6d919c.woff2.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/index.49bdd4af.css",
+      "url": "https://paperpilot.dev/advent/assets/index.49bdd4af.css",
+      "status": 200,
+      "contentType": "text/css; charset=utf-8",
+      "bytes": 45758,
+      "sha256": "1e053f6181c9ebe793705e63d949dbc6f78d3b91d910763388b972bf75bf117b",
+      "archive": "archive/original-text/assets/index.49bdd4af.css",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/index.67298ddd.js",
+      "url": "https://paperpilot.dev/advent/assets/index.67298ddd.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 1213743,
+      "sha256": "8677266795f700e216213f729fcd0096c033361f3f93f78662ff090cf74327f2",
+      "archive": "archive/original-text/assets/index.67298ddd.js",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/is-plain-object.906d88e8.js",
+      "url": "https://paperpilot.dev/advent/assets/is-plain-object.906d88e8.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 393,
+      "sha256": "624bc4ea1556dc7c7799198d6b05d470e8d111c251a0f408c3f9bb272ad48e7d",
+      "archive": "archive/original-text/assets/is-plain-object.906d88e8.js",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/letterbox.e01917c1.png",
+      "url": "https://paperpilot.dev/advent/assets/letterbox.e01917c1.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 12786,
+      "sha256": "e01917c16d0b1eda7252e8043355d709ef11832b78c48b6d7b1ef71e48e47f37",
+      "archive": "archive/binary-base64/assets/letterbox.e01917c1.png.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/log.b9641ef8.svg",
+      "url": "https://paperpilot.dev/advent/assets/log.b9641ef8.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 2568,
+      "sha256": "b9641ef845230a39a3db2284494b257a24c770cc9f3b7daecf492d5fd6bc89f0",
+      "archive": "archive/original-text/assets/log.b9641ef8.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/lz-string.f2f3b7cf.js",
+      "url": "https://paperpilot.dev/advent/assets/lz-string.f2f3b7cf.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 4667,
+      "sha256": "3faa5d22fca7405b5d805ff81fa339dad6e94d0160eca0ca8afb7304924c68ce",
+      "archive": "archive/original-text/assets/lz-string.f2f3b7cf.js",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/material-icons-base-400-normal.47b692f3.woff",
+      "url": "https://paperpilot.dev/advent/assets/material-icons-base-400-normal.47b692f3.woff",
+      "status": 200,
+      "contentType": "font/woff",
+      "bytes": 156048,
+      "sha256": "47b692f3af821a14ae59f5cadbcdf89164eca0d2f5e3d7720ddf0ae92c87b842",
+      "archive": "archive/binary-base64/assets/material-icons-base-400-normal.47b692f3.woff.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/material-icons-base-400-normal.cc0462d5.woff2",
+      "url": "https://paperpilot.dev/advent/assets/material-icons-base-400-normal.cc0462d5.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 121568,
+      "sha256": "cc0462d5bddce0f789a848ca38f476804e1d41f1ee45f658f4378ffc034adcfd",
+      "archive": "archive/binary-base64/assets/material-icons-base-400-normal.cc0462d5.woff2.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/metal.7407f5d1.png",
+      "url": "https://paperpilot.dev/advent/assets/metal.7407f5d1.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 7036,
+      "sha256": "7407f5d13884fcff93f0c4a72b75f780784c62735683010d1c366b392e00eb06",
+      "archive": "archive/binary-base64/assets/metal.7407f5d1.png.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/nanoevents.1080beb7.js",
+      "url": "https://paperpilot.dev/advent/assets/nanoevents.1080beb7.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 211,
+      "sha256": "42320ca7295deef31a59bc35cdabf96657b3db2f9461a253fe7c37094d56effb",
+      "archive": "archive/original-text/assets/nanoevents.1080beb7.js",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/ngraph.events.083734c6.js",
+      "url": "https://paperpilot.dev/advent/assets/ngraph.events.083734c6.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 968,
+      "sha256": "3a41e58a3ec01631f1cf58b4f410d34414ceb195649fc261b6ddf458a441cd77",
+      "archive": "archive/original-text/assets/ngraph.events.083734c6.js",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/panzoom.9e1878dd.js",
+      "url": "https://paperpilot.dev/advent/assets/panzoom.9e1878dd.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 13256,
+      "sha256": "171d26f75b87fb625e10dbee686d988f1a7c1971ff115ee3891e3ecf2cda235d",
+      "archive": "archive/original-text/assets/panzoom.9e1878dd.js",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/paperStacks.4c96ec8c.png",
+      "url": "https://paperpilot.dev/advent/assets/paperStacks.4c96ec8c.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 8055,
+      "sha256": "4c96ec8c4edfe6c23d89a24d98c50f815b9e41b427e265abdcd800f1016ca222",
+      "archive": "archive/binary-base64/assets/paperStacks.4c96ec8c.png.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/plank.ed803f01.svg",
+      "url": "https://paperpilot.dev/advent/assets/plank.ed803f01.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 1851,
+      "sha256": "ed803f0195a27dbf8e03e56f6baf4c06f6523cfafd6afa92d7703e6497f5fbfd",
+      "archive": "archive/original-text/assets/plank.ed803f01.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/plastic.b8ac74ff.png",
+      "url": "https://paperpilot.dev/advent/assets/plastic.b8ac74ff.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 7762,
+      "sha256": "b8ac74ffe3db26e48dbb64f911fc3448518f722b48934959bcf3ce5c346a4678",
+      "archive": "archive/binary-base64/assets/plastic.b8ac74ff.png.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/present.7062e549.svg",
+      "url": "https://paperpilot.dev/advent/assets/present.7062e549.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 3325,
+      "sha256": "7062e54903ab5d47f41657d54dd80b526cc33bb8919fdd8d9deb1ae2fee29cc6",
+      "archive": "archive/original-text/assets/present.7062e549.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/presentmaker.3f610bc0.svg",
+      "url": "https://paperpilot.dev/advent/assets/presentmaker.3f610bc0.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 3799,
+      "sha256": "3f610bc0388fe7d2901f831151eb4d6c639a573916a621fd4ab4c07382e4aabf",
+      "archive": "archive/original-text/assets/presentmaker.3f610bc0.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/presents.239bd910.png",
+      "url": "https://paperpilot.dev/advent/assets/presents.239bd910.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 5476,
+      "sha256": "239bd9108edbf54b49c7e87cdd503bbe527da4e09e4f0607943f07e96595287e",
+      "archive": "archive/binary-base64/assets/presents.239bd910.png.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/querystring.b35d81f8.js",
+      "url": "https://paperpilot.dev/advent/assets/querystring.b35d81f8.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 1066,
+      "sha256": "0625cc80a3aa8a4047b8e77456e4441e550088976d9e409ff9938039697a0f5c",
+      "archive": "archive/original-text/assets/querystring.b35d81f8.js",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/reindeer.e74a3003.png",
+      "url": "https://paperpilot.dev/advent/assets/reindeer.e74a3003.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 58589,
+      "sha256": "e74a3003e1ff4303fe2a4969c12bd12e569f86fc8072189a8fa5bde1bf67db20",
+      "archive": "archive/binary-base64/assets/reindeer.e74a3003.png.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/ribbons.4f911bf2.png",
+      "url": "https://paperpilot.dev/advent/assets/ribbons.4f911bf2.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 18684,
+      "sha256": "4f911bf20ba38d9ac0d0530d50f44853cb702c61559868b3e9188414e696c7ea",
+      "archive": "archive/binary-base64/assets/ribbons.4f911bf2.png.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/roboto-mono-all-400-normal.66268f92.woff",
+      "url": "https://paperpilot.dev/advent/assets/roboto-mono-all-400-normal.66268f92.woff",
+      "status": 200,
+      "contentType": "font/woff",
+      "bytes": 47300,
+      "sha256": "66268f925b139bd3074492eff60e272912655e1fd7fb7c945d45df98df5c9b6b",
+      "archive": "archive/binary-base64/assets/roboto-mono-all-400-normal.66268f92.woff.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/roboto-mono-cyrillic-400-normal.8c367f2f.woff2",
+      "url": "https://paperpilot.dev/advent/assets/roboto-mono-cyrillic-400-normal.8c367f2f.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 7064,
+      "sha256": "8c367f2f5106c68d2d048b57ce68e1e95e8413eb4f50304de5b029a807d54050",
+      "archive": "archive/binary-base64/assets/roboto-mono-cyrillic-400-normal.8c367f2f.woff2.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/roboto-mono-cyrillic-ext-400-normal.eef02d41.woff2",
+      "url": "https://paperpilot.dev/advent/assets/roboto-mono-cyrillic-ext-400-normal.eef02d41.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 13016,
+      "sha256": "eef02d41c7e52c675639d96780027e2054ba7f4f323f6f411463c2fe940c88f9",
+      "archive": "archive/binary-base64/assets/roboto-mono-cyrillic-ext-400-normal.eef02d41.woff2.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/roboto-mono-greek-400-normal.53a8927b.woff2",
+      "url": "https://paperpilot.dev/advent/assets/roboto-mono-greek-400-normal.53a8927b.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 5552,
+      "sha256": "53a8927b56f2d37222e0bd3eda259e3a7f37beafa3b1973e0864bd4202359d8f",
+      "archive": "archive/binary-base64/assets/roboto-mono-greek-400-normal.53a8927b.woff2.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/roboto-mono-latin-400-normal.7295944e.woff2",
+      "url": "https://paperpilot.dev/advent/assets/roboto-mono-latin-400-normal.7295944e.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 12312,
+      "sha256": "7295944e0067d71c5d5276d397dc0299afb519f277ba644aec0b96343e4185d1",
+      "archive": "archive/binary-base64/assets/roboto-mono-latin-400-normal.7295944e.woff2.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/roboto-mono-latin-ext-400-normal.820adbd1.woff2",
+      "url": "https://paperpilot.dev/advent/assets/roboto-mono-latin-ext-400-normal.820adbd1.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 8588,
+      "sha256": "820adbd147a74a804a99d175490b037459de9272f39599ac11def31929db3e3a",
+      "archive": "archive/binary-base64/assets/roboto-mono-latin-ext-400-normal.820adbd1.woff2.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/rotateLeft.c8791063.svg",
+      "url": "https://paperpilot.dev/advent/assets/rotateLeft.c8791063.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 1151,
+      "sha256": "c879106302ef017e42f3ed4068d001486625ce9548bfe1f1e9e4165966298005",
+      "archive": "archive/original-text/assets/rotateLeft.c8791063.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/rotateRight.fc51781c.svg",
+      "url": "https://paperpilot.dev/advent/assets/rotateRight.fc51781c.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 1111,
+      "sha256": "fc51781c0ac2eac3e166723697a4adfa36a313ae341c27a5bc61ace9970e48dc",
+      "archive": "archive/original-text/assets/rotateRight.fc51781c.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/santasSack.e8f704d0.png",
+      "url": "https://paperpilot.dev/advent/assets/santasSack.e8f704d0.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 22036,
+      "sha256": "e8f704d059d3050ccb171d609e351fec5960a78b2c7216d48b0d8593ac1c9f18",
+      "archive": "archive/binary-base64/assets/santasSack.e8f704d0.png.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/sawmill.5767d66f.svg",
+      "url": "https://paperpilot.dev/advent/assets/sawmill.5767d66f.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 5133,
+      "sha256": "5767d66f42ad5f75bfb1603ff3d3291884e068f37e1f3877d84aee1189037401",
+      "archive": "archive/original-text/assets/sawmill.5767d66f.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/shed.7dd96184.svg",
+      "url": "https://paperpilot.dev/advent/assets/shed.7dd96184.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 3333,
+      "sha256": "7dd96184676ac37e54908dba5fd3f9a496c3ee0f52e0dac1bb4036e5173c4732",
+      "archive": "archive/original-text/assets/shed.7dd96184.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/shovel.1ca1dbea.svg",
+      "url": "https://paperpilot.dev/advent/assets/shovel.1ca1dbea.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 2614,
+      "sha256": "1ca1dbea445373589df84e370fd74812ac7a0afc17885729fab2cf7f4a0b9ce8",
+      "archive": "archive/original-text/assets/shovel.1ca1dbea.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/shovelmaker.422bcdb1.svg",
+      "url": "https://paperpilot.dev/advent/assets/shovelmaker.422bcdb1.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 2918,
+      "sha256": "422bcdb144848eac6ffc3432dca2a391783fa1bc088f437b7952a4dfc40f7d8d",
+      "archive": "archive/original-text/assets/shovelmaker.422bcdb1.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/sleigh.5a68a873.png",
+      "url": "https://paperpilot.dev/advent/assets/sleigh.5a68a873.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 68911,
+      "sha256": "5a68a873171819c86aafdfc2a40df60032702bfc094ae1cf85da6e9c590752ed",
+      "archive": "archive/binary-base64/assets/sleigh.5a68a873.png.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/sleighWSack.7f1101f4.png",
+      "url": "https://paperpilot.dev/advent/assets/sleighWSack.7f1101f4.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 74604,
+      "sha256": "7f1101f4fde12966b9effe68938be9a52eb8ae440328a4971d9fbfab207729fb",
+      "archive": "archive/binary-base64/assets/sleighWSack.7f1101f4.png.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/snowflake.7c011a13.svg",
+      "url": "https://paperpilot.dev/advent/assets/snowflake.7c011a13.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 2434,
+      "sha256": "7c011a133796f6a538c54c234d5003f91bcab0c1ed6aba4585ec20f582d6fef1",
+      "archive": "archive/original-text/assets/snowflake.7c011a13.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/sortablejs.e4e9a931.js",
+      "url": "https://paperpilot.dev/advent/assets/sortablejs.e4e9a931.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 44952,
+      "sha256": "49ac593bd6a778a409efb009cbf28a1d763dbf54b55809ead5eee9a8c71ef8e2",
+      "archive": "archive/original-text/assets/sortablejs.e4e9a931.js",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/stuffing.21738d78.svg",
+      "url": "https://paperpilot.dev/advent/assets/stuffing.21738d78.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 3118,
+      "sha256": "21738d78f624a47f2b67c9fc7e5513e385b41911d8a9b8816309f0191e9dc9bf",
+      "archive": "archive/original-text/assets/stuffing.21738d78.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/stuffingmaker.15225150.svg",
+      "url": "https://paperpilot.dev/advent/assets/stuffingmaker.15225150.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 3484,
+      "sha256": "152251509974ae2293aa16f7f8d3f701e041fc7cb9a3d8d8b20e6ce3e3a5a429",
+      "archive": "archive/original-text/assets/stuffingmaker.15225150.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/sws.714ad454.png",
+      "url": "https://paperpilot.dev/advent/assets/sws.714ad454.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 4680,
+      "sha256": "714ad4546c41ef78e515abce601732df64c8a6b8d1768cefdf9ad568e54b7449",
+      "archive": "archive/binary-base64/assets/sws.714ad454.png.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/teddyBear.15e16cc2.png",
+      "url": "https://paperpilot.dev/advent/assets/teddyBear.15e16cc2.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 50878,
+      "sha256": "15e16cc25ce47037503bd7f80ba98e257cfdaefb26ecfcd7bf05dac0c1093968",
+      "archive": "archive/binary-base64/assets/teddyBear.15e16cc2.png.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/thread.ebec2bc0.svg",
+      "url": "https://paperpilot.dev/advent/assets/thread.ebec2bc0.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 6384,
+      "sha256": "ebec2bc03dab0429274cef4fbc0d8b3f2baa05bda3bcb192692651fe30399d85",
+      "archive": "archive/original-text/assets/thread.ebec2bc0.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/threadmaker.5e4b05d5.svg",
+      "url": "https://paperpilot.dev/advent/assets/threadmaker.5e4b05d5.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 6768,
+      "sha256": "5e4b05d592cda74d9d6e9f0bc032215f082c5895a70f28e81786dec122859fd0",
+      "archive": "archive/original-text/assets/threadmaker.5e4b05d5.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/tree.35808197.png",
+      "url": "https://paperpilot.dev/advent/assets/tree.35808197.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 8032,
+      "sha256": "3580819797ec59eb17ce4d611cee7789eb0a76fd116fb37b646705d92a846c6e",
+      "archive": "archive/binary-base64/assets/tree.35808197.png.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/truck.2cfdba76.svg",
+      "url": "https://paperpilot.dev/advent/assets/truck.2cfdba76.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 9628,
+      "sha256": "2cfdba7654bc35ab0ef21fad494e8a886d6ba8dbcea2ba2209723532a6a7b764",
+      "archive": "archive/original-text/assets/truck.2cfdba76.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/truck.ed3d0e9b.png",
+      "url": "https://paperpilot.dev/advent/assets/truck.ed3d0e9b.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 22435,
+      "sha256": "ed3d0e9bec3cf3eb5f7e3c71feb943e3bff87289cd14a4b038128378080cf931",
+      "archive": "archive/binary-base64/assets/truck.ed3d0e9b.png.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/truckmaker.7375630d.svg",
+      "url": "https://paperpilot.dev/advent/assets/truckmaker.7375630d.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 10013,
+      "sha256": "7375630d7ccaeecc0243984d4b136f294cc79d7d9a0500c30824fa4c6989bec2",
+      "archive": "archive/original-text/assets/truckmaker.7375630d.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/url.1821b64b.js",
+      "url": "https://paperpilot.dev/advent/assets/url.1821b64b.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 10409,
+      "sha256": "1274f72bf26bdd5fed9a015b3b2a2980166d702b6a3c2e5ecdda9487c2fef022",
+      "archive": "archive/original-text/assets/url.1821b64b.js",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/vue-next-select.9e6f4164.css",
+      "url": "https://paperpilot.dev/advent/assets/vue-next-select.9e6f4164.css",
+      "status": 200,
+      "contentType": "text/css; charset=utf-8",
+      "bytes": 4072,
+      "sha256": "c88efa520a7f63ed87f281907afead25fa94dfd69c1a77f9d52f0345ce1bc0a1",
+      "archive": "archive/original-text/assets/vue-next-select.9e6f4164.css",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/vue-next-select.d15705a0.js",
+      "url": "https://paperpilot.dev/advent/assets/vue-next-select.d15705a0.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 24578,
+      "sha256": "37c65d302321fa02cb354194718362e8402e6a147e0ed676c7677dd232b4c244",
+      "archive": "archive/original-text/assets/vue-next-select.d15705a0.js",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/vue-panzoom.f6869ea5.js",
+      "url": "https://paperpilot.dev/advent/assets/vue-panzoom.f6869ea5.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 2230,
+      "sha256": "cdf7c5847771553638d54241f43bf9c34935e9982087ac76b938bb0727fc8835",
+      "archive": "archive/original-text/assets/vue-panzoom.f6869ea5.js",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/vue-textarea-autosize.35804eaf.js",
+      "url": "https://paperpilot.dev/advent/assets/vue-textarea-autosize.35804eaf.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 3002,
+      "sha256": "4f5d34afb3361ddae358063c20dc349cbd4d01c4b1331c801a345ec879845d8b",
+      "archive": "archive/original-text/assets/vue-textarea-autosize.35804eaf.js",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/vue-toastification.4b5f8ac8.css",
+      "url": "https://paperpilot.dev/advent/assets/vue-toastification.4b5f8ac8.css",
+      "status": 200,
+      "contentType": "text/css; charset=utf-8",
+      "bytes": 12865,
+      "sha256": "4522082cba4909ad4b9a81e3b657c4c243f2e62f6dd5556d1a7b1a72caff6405",
+      "archive": "archive/original-text/assets/vue-toastification.4b5f8ac8.css",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/vue-toastification.7ec3a26c.js",
+      "url": "https://paperpilot.dev/advent/assets/vue-toastification.7ec3a26c.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 18146,
+      "sha256": "951c3a10cb7490886cb387cc153af6660bbafc42eeefd84f3164b364ea9825d4",
+      "archive": "archive/original-text/assets/vue-toastification.7ec3a26c.js",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/vue.dd1d82d0.js",
+      "url": "https://paperpilot.dev/advent/assets/vue.dd1d82d0.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 4146,
+      "sha256": "bfeb52393c1390e817e85e5c06950d44105bcbf0293c47db5445c51368c4dcd4",
+      "archive": "archive/original-text/assets/vue.dd1d82d0.js",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/vuedraggable.179e27ef.js",
+      "url": "https://paperpilot.dev/advent/assets/vuedraggable.179e27ef.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 51160,
+      "sha256": "93caa5e1e3960803465294bd65d9a223d3aaaf9c1b82520cfa1eb533432d6f8c",
+      "archive": "archive/original-text/assets/vuedraggable.179e27ef.js",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/wheel.6b5ab7f1.svg",
+      "url": "https://paperpilot.dev/advent/assets/wheel.6b5ab7f1.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 3357,
+      "sha256": "6b5ab7f1626f890b11509b6e2a835e756638479e33e91e4a58abca801db3a377",
+      "archive": "archive/original-text/assets/wheel.6b5ab7f1.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/wheel.f03080ac.js",
+      "url": "https://paperpilot.dev/advent/assets/wheel.f03080ac.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 211,
+      "sha256": "2e54d2aa34f1aee819a88eff65a8dea93e0d2178bb87ea7ab24e0a3503175bfc",
+      "archive": "archive/original-text/assets/wheel.f03080ac.js",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/wheelmaker.e51cb13a.svg",
+      "url": "https://paperpilot.dev/advent/assets/wheelmaker.e51cb13a.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 3828,
+      "sha256": "e51cb13aeb181d47451e9e595e1b1860f274063b4f3ddbf052e5cf5fadac8f17",
+      "archive": "archive/original-text/assets/wheelmaker.e51cb13a.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/workbox-window.4a8794bb.js",
+      "url": "https://paperpilot.dev/advent/assets/workbox-window.4a8794bb.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 5305,
+      "sha256": "906697ba9e59f479384a65041956bfd9b563e55807fdd442bd1581edbf908334",
+      "archive": "archive/original-text/assets/workbox-window.4a8794bb.js",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "assets/workshopMansion.f5e58b53.png",
+      "url": "https://paperpilot.dev/advent/assets/workshopMansion.f5e58b53.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 24836,
+      "sha256": "f5e58b5331fd12559a57390b24b49385e23420a684f08182abc883affda6127f",
+      "archive": "archive/binary-base64/assets/workshopMansion.f5e58b53.png.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "assets/wrappingPaper.7d754375.png",
+      "url": "https://paperpilot.dev/advent/assets/wrappingPaper.7d754375.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 13218,
+      "sha256": "7d754375efbb6692bc452bae839e45ded3e57171bfc31d29d8babf3922bf3ef1",
+      "archive": "archive/binary-base64/assets/wrappingPaper.7d754375.png.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "favicon.ico",
+      "url": "https://paperpilot.dev/advent/favicon.ico",
+      "status": 200,
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 15406,
+      "sha256": "bbf60e123f16bc4942954fc928cb080ea95a09f355f6291681f9ff24a9bcd307",
+      "archive": "archive/binary-base64/favicon.ico.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "favicon.svg",
+      "url": "https://paperpilot.dev/advent/favicon.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 2283,
+      "sha256": "7f1e87663c5c1ec98ebb867f69ac06eef3b960fbe5961b539882301262d70f8e",
+      "archive": "archive/original-text/favicon.svg",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "index.html",
+      "url": "https://paperpilot.dev/advent/index.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 2853,
+      "sha256": "fcc6f438addfe26c7e91e6725f9141b8ca82f5fce9d87488cd35efabb181a5d4",
+      "archive": "archive/original-text/index.html",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "url": "https://paperpilot.dev/advent/manifest.webmanifest",
+      "status": 200,
+      "contentType": "application/manifest+json",
+      "bytes": 493,
+      "sha256": "901f28d8442bed46e2dc679613c45c1eda708ec1154d7c668779fab82a5bf902",
+      "archive": "archive/original-text/manifest.webmanifest",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "pwa-192x192.png",
+      "url": "https://paperpilot.dev/advent/pwa-192x192.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 10696,
+      "sha256": "41a7612d6b4477ccd517000ac8c2275e3061f2d8bb2f821701ad21cea6befc15",
+      "archive": "archive/binary-base64/pwa-192x192.png.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "pwa-512x512.png",
+      "url": "https://paperpilot.dev/advent/pwa-512x512.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 39043,
+      "sha256": "e946d60b4c3ce1fabfdcfd02c726f2a4634953e8805e40ddba201f8eae1e9986",
+      "archive": "archive/binary-base64/pwa-512x512.png.b64",
+      "transferEncoding": "base64"
+    },
+    {
+      "path": "robots.txt",
+      "url": "https://paperpilot.dev/advent/robots.txt",
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8",
+      "bytes": 23,
+      "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95",
+      "archive": "archive/original-text/robots.txt",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "sw.js",
+      "url": "https://paperpilot.dev/advent/sw.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 2806,
+      "sha256": "3b102ee20f1b9421f18c50f049e539a4516a7e1a9922b7d6bbaa0b0b719697ce",
+      "archive": "archive/original-text/sw.js",
+      "transferEncoding": "utf-8"
+    },
+    {
+      "path": "workbox-7369c0e1.js",
+      "url": "https://paperpilot.dev/advent/workbox-7369c0e1.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 14986,
+      "sha256": "94994c930617127cf203324360b973f1f539072c45dbec47b63a21ca3500e72d",
+      "archive": "archive/original-text/workbox-7369c0e1.js",
+      "transferEncoding": "utf-8"
+    }
+  ]
+}

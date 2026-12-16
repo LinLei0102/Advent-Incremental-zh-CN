@@ -1,0 +1,27 @@
+{
+  "source": "https://paperpilot.dev/advent/",
+  "resourceFiles": 110,
+  "textFilesArchived": 72,
+  "binaryFilesArchived": 38,
+  "dictionaryRawEntries": 1650,
+  "dictionaryNormalizedEntries": 1636,
+  "runtimeCharacters": 102074,
+  "localizationRuntimeVersion": "1.2.0",
+  "enhancementScriptCharacters": 18941,
+  "localizedStoryParagraphs": 60,
+  "dynamicRuleCount": 47,
+  "dynamicTokenPhrasesAdded": 18,
+  "lastPatched": "2026-12-17",
+  "features": {
+    "settingsLanguageSwitch": "Settings > 界面语言 / Language; zh-CN default, English restores original strings and artwork; persisted in localStorage key advent-incremental-language",
+    "saveFileExport": "Saves Manager > 存档文件; export chosen save as readable .json or native .txt via the game native export encoder",
+    "saveFileImport": "Saves Manager > 导入存档文件…; accepts .json and .txt, plain JSON/Base64/LZString; creates a new save without overwriting existing saves"
+  },
+  "note": "翻译运行时同时处理静态词条、正则动态句式、DOM 拼接句与混合文本中的专名；已覆盖预设存档标签、快捷键、信息弹窗版本/游玩时间、工厂动态说明与资源产出瓶颈。",
+  "progressLabelRules": [
+    "/N elves",
+    "/N days decorated",
+    "/click"
+  ],
+  "resourceNameAudit": "全部 34 个运行时资源显示名均已覆盖，包含 pulp=纸浆"
+}
