@@ -161,7 +161,7 @@
         "average", "equilibrium: +", "Cost:", "/s", ", limited by",
         "logs", "saplings", "trees", "tree", "cloth", "wool", "sheep", "coal", "ash", "consoles", "presents", "trained elves", "letters processed", "metal ingots", "ore", "oil", "depth", "packed presents", "paper", "plastic", "clothes", "wooden blocks", "trucks", "foundation progress", "boxes", "dyes", "toys", "energy", "ribbon", "ribbons", "dye",
         " and ", "Planks", "Thread", "Wheels", "Buttons", "Stuffing", "Shovel", "Bucket", "Circuit Board", "Wooden Blocks", "Clothes", "Trucks", "Teddy Bear", "Shovel and Pail", "Game Console", "cutting speed", "planting speed", "forest cap", "pulp", "smelting speed", "ore gain", "coal gain",
-        "total packed presents", "small fires", "teddy bears", "shovel and pails", "cities solved", "Sum of Dyes"
+        "total packed presents", "small fires", "teddy bears", "shovel and pails", "cities solved", "Sum of Dyes", "Dye"
     ];
     function escRe(s) { return s.replace(/[.*+?^$()|[\]\\{}\\]/g, "\\$&"); }
     var TOKEN_RES = TOKEN_KEYS.filter(function (k) { return has(TRIM, k) || has(RAW, k); }).sort(function (a, b) { return b.length - a.length; }).map(function (k) {
