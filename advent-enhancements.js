@@ -200,9 +200,41 @@
         });
     }
 
+    var svgPromises = Object.create(null);
+    var svgPending = new WeakSet();
+    function loadSvgAsDataUri(url) {
+        if (!svgPromises[url]) {
+            svgPromises[url] = fetch(url).then(function (response) {
+                if (!response.ok) throw new Error("HTTP " + response.status);
+                return response.text();
+            }).then(function (svgText) {
+                if (!/<svg[\s>]/i.test(svgText)) throw new Error("Not an SVG document");
+                return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svgText);
+            });
+        }
+        return svgPromises[url];
+    }
+    function repairSvgImages() {
+        var images = document.querySelectorAll('img[src]');
+        for (var i = 0; i < images.length; i++) {
+            var img = images[i];
+            var raw = img.getAttribute("src") || "";
+            if (!/\.svg(?:[?#]|$)/i.test(raw) || /^(?:data:|blob:)/i.test(raw)) continue;
+            var url;
+            try { url = new URL(raw, document.baseURI); } catch (e) { continue; }
+            if (url.origin !== window.location.origin) continue;
+            if (svgPending.has(img)) continue;
+            svgPending.add(img);
+            loadSvgAsDataUri(url.href).then(function (current) {
+                return function (dataUri) { if (current.isConnected) current.setAttribute("src", dataUri); };
+            }(img)).catch(function () { svgPending.delete(img); });
+        }
+    }
+
     function ensureEnhancements() {
         ensureLanguageSetting();
         ensureSaveTools();
+        repairSvgImages();
     }
 
     function findNativeExportButton(card) {
