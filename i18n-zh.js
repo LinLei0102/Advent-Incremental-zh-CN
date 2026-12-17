@@ -107,8 +107,10 @@
         [/^Print a copy of "([^"]+)", which (.+?) will use to improve their skills! Each copy printed will reduce the "([^"]+)" price scaling by 0\.95x and make (.+?) purchase \+10% faster!$/, function (m) {
             return "打印一本《" + stripBrackets(named(m[1])) + "》，" + named(m[2]) + "将用它来提升技能！每印刷一本，都会使“" + named(m[3]) + "”的价格增长倍率乘以 0.95，并使" + named(m[4]) + "的购买速度提高 10%！";
         }],
-        [/^Takes in (.+?) dye, (.+?) plastic, (.+?) cloth, (.+?) boxes, and (.+?) toys of any type \(from storage\) to produce (.+?) presents every tick\.$/, function (m) {
-            return "每刻消耗 " + m[1] + " 染料、" + m[2] + " 塑料、" + m[3] + " 布料、" + m[4] + " 盒子以及 " + m[5] + " 件任意类型的玩具（来自库存），产出 " + m[6] + " 件礼物。";
+        [/^Takes in (.+?) dye, (.+?) plastic, (.+?) cloth, (.+?) boxes, and (.+?) toys of any type \(from storage\) to produce (.+?) presents every tick\.( You can feed it wheels, buttons, stuffing, and circuit boards to increase its output\.)?$/, function (m) {
+            var result = "每刻从库存中消耗 " + m[1] + " 染料、" + m[2] + " 塑料、" + m[3] + " 布料、" + m[4] + " 盒子以及 " + m[5] + " 件任意类型的玩具，产出 " + m[6] + " 件礼物。";
+            if (m[7]) result += "你还可以向它投入车轮、纽扣、填充物和电路板来提高产量。";
+            return result;
         }],
         [/^(.+) Chambers$/, function (m) { var n = named(m[1]); return n === m[1] ? n + " Chambers" : n + "调配槽"; }],
         [/^x(.+) to wood production$/, function (m) { return "木材生产 ×" + m[1]; }],
