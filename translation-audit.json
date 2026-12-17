@@ -7,7 +7,7 @@
   "dictionaryNormalizedEntries": 1640,
   "runtimeCharacters": 103036,
   "localizationRuntimeVersion": "1.2.0",
-  "enhancementScriptCharacters": 18941,
+  "enhancementScriptCharacters": 20416,
   "localizedStoryParagraphs": 60,
   "dynamicRuleCount": 47,
   "dynamicTokenPhrasesAdded": 27,
@@ -17,7 +17,7 @@
     "saveFileExport": "Saves Manager > 存档文件; export chosen save as readable .json or native .txt via the game native export encoder",
     "saveFileImport": "Saves Manager > 导入存档文件…; accepts .json and .txt, plain JSON/Base64/LZString; creates a new save without overwriting existing saves"
   },
-  "note": "翻译运行时同时处理静态词条、正则动态句式、DOM 拼接句与混合文本中的专名；已覆盖预设存档标签、快捷键、信息弹窗版本/游玩时间、工厂动态说明与资源产出瓶颈。",
+  "note": "翻译运行时同时处理静态词条、正则动态句式、DOM 拼接句与混合文本中的专名；已覆盖预设存档标签、快捷键、信息弹窗版本/游玩时间、工厂动态说明与资源产出瓶颈。 另含本地 SVG 数据 URI 回退，避免部分静态服务器错误 MIME 导致图标损坏。",
   "progressLabelRules": [
     "/N elves",
     "/N days decorated",
@@ -32,5 +32,6 @@
     "smelting speed",
     "ore gain",
     "coal gain"
-  ]
+  ],
+  "svgMimeFallback": true
 }

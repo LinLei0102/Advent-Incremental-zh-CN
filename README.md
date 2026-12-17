@@ -34,6 +34,8 @@ python -m http.server 8765 --bind 127.0.0.1 --directory zh-CN
 
 然后访问 <http://127.0.0.1:8765/>。全程不依赖外网；页面所需的 PNG、字体内嵌为 data URI，其余脚本、样式与 SVG 都在本地目录中。
 
+> 如果本地静态服务器把 `.svg` 以错误的 MIME（例如 `image/svg`）返回，页面会自动把同源 SVG 读取并转换为 data URI 后渲染，不会出现裂图；这一兼容逻辑不影响 GitHub Pages 在线版。
+
 原版英文的离线查看方式：
 
 ```powershell
